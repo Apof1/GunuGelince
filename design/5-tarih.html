@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#bfd1e0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15233d">
+<title>Gününü seç</title>
+<link rel="icon" href="ikon.svg">
+<link rel="stylesheet" href="tasarim.css">
+<link rel="stylesheet" href="onizleme.css">
+<script src="onizleme.js" defer></script>
+</head>
+<body>
+<main class="ekran" id="acik">
+  <header class="ust"><a class="ikon-dugme" href="4-alici.html" aria-label="Alıcılara dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="iki-sutun">
+    <div class="akis">
+      <h1 tabindex="-1">Hangi gün açılsın?</h1>
+      <div class="alan"><label for="acik-t">Açılacağı gün</label><input type="date" id="acik-t" min="2027-06-15" max="2127-06-14" value="2045-04-14"></div>
+      <div aria-live="polite"><p class="secilen-tarih">14 Nisan 2045</p><p>17 yıl 10 ay sonra. O sabah saat 09.00’da haber veririz.</p></div>
+    </div>
+    <section class="akis" aria-labelledby="acik-y">
+      <h2 id="acik-y">Ya da bir yaş çizgisi seç</h2>
+      <p class="soluk">İleride doğacak çocuğum için girdiğin doğum tarihi: 14 Nisan 2027.</p>
+      <div class="pervaz yaslar"><ul>
+        <li><button class="yas" type="button" aria-pressed="true"><span>18 yaş</span><span>14 Nisan 2045</span></button></li>
+        <li><button class="yas" type="button" aria-pressed="false"><span>7 yaş</span><span>14 Nisan 2034</span></button></li>
+        <li><button class="yas" type="button" aria-pressed="false"><span>1 yaş</span><span>14 Nisan 2028</span></button></li>
+      </ul></div>
+    </section>
+    <div class="eylemler"><a class="dugme" href="6-gonder.html">Devam et</a></div>
+  </form>
+</main>
+
+<main class="ekran" id="kapali" hidden>
+  <header class="ust"><a class="ikon-dugme" href="4-alici.html" aria-label="Alıcılara dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="iki-sutun">
+    <div class="akis">
+      <h1 tabindex="-1">Hangi gün açılsın?</h1>
+      <div class="alan"><label for="kapali-t">Açılacağı gün</label><input type="date" id="kapali-t" min="2027-06-15" max="2127-06-14"></div>
+      <div aria-live="polite"><p class="soluk">En erken yarını seçebilirsin.</p></div>
+    </div>
+    <section class="akis" aria-labelledby="kapali-y">
+      <h2 id="kapali-y">Ya da bir yaş çizgisi seç</h2>
+      <p>Çizgiler şimdilik kapalı: “İleride doğacak çocuğum” için doğum tarihi girilmemiş. <a href="8-kisiler.html#cocuk">Doğum tarihini gir</a></p>
+      <div class="pervaz yaslar"><ul>
+        <li><button class="yas" type="button" disabled><span>18 yaş</span><span>18. yaş günü</span></button></li>
+        <li><button class="yas" type="button" disabled><span>7 yaş</span><span>7. yaş günü</span></button></li>
+        <li><button class="yas" type="button" disabled><span>1 yaş</span><span>1. yaş günü</span></button></li>
+      </ul></div>
+    </section>
+    <div class="eylemler"><button class="dugme" type="button" disabled>Devam et</button></div>
+  </form>
+</main>
+</body>
+</html>

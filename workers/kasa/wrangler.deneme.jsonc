@@ -1,0 +1,18 @@
+{
+  // Yalnızca yerel deneme ve testler. wrangler.jsonc'den tek farkı main ve vars (tests/ bunu denetler).
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "gunu-gelince-kasa",
+  "main": "index.deneme.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["*/15 * * * *"] },
+  "d1_databases": [
+    { "binding": "MEKTUPLAR", "database_name": "gunu-gelince-mektuplar", "database_id": "YAYINDA-DOLDUR-MEKTUPLAR", "migrations_dir": "migrations" }
+  ],
+  "r2_buckets": [{ "binding": "YEDEK", "bucket_name": "gunu-gelince-yedek" }],
+  "send_email": [{ "name": "EPOSTA" }],
+  "vars": { "SITE_ADRESI": "http://localhost:8787", "GONDEREN": "mektup@deneme.example", "ISLETEN_EPOSTA": "isleten@deneme.example" },
+  "secrets": { "required": ["KASA_OZEL_ANAHTAR", "VAPID_OZEL_ANAHTAR"] },
+  "observability": { "enabled": true }
+}

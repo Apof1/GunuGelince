@@ -1,0 +1,12 @@
+@import "../../design/tasarim.css";
+
+.kurtar { padding-block: var(--b6); }
+.kurtar .alan { margin-top: var(--b5); }
+.alan textarea { width: 100%; padding: .5rem .875rem; border: 2px solid var(--grafit); border-radius: 4px; background: var(--kagit); font: 1.125rem/1.6 ui-monospace, Consolas, Menlo, monospace; text-transform: uppercase; resize: vertical; }
+.alan input[type="file"] { padding: .5rem; font-size: 1rem; }
+.alan input::file-selector-button { min-height: 2.25rem; margin-right: var(--b3); padding: 0 var(--b4); border: 2px solid var(--grafit); border-radius: 4px; background: transparent; color: inherit; font: 700 1rem var(--okul); cursor: pointer; }
+.kurtar li { margin-top: var(--b5); padding: var(--b5) var(--b4); border-radius: 3px; background: var(--kagit); box-shadow: 0 2px 8px var(--golge); }
+.kurtar li > * + * { margin-top: var(--b3); }
+.kurtar > .kucuk { margin-top: var(--b5); }
+.kurtar .kod-no { font-family: ui-monospace, Consolas, Menlo, monospace; }
+.kurtar .mektup { background: none; }

@@ -1,0 +1,28 @@
+{
+  "name": "zaman-mektubu",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node tools/yerel.ts",
+    "derle": "node tools/derle.ts",
+    "tip": "tsc -p tsconfig.json && tsc -p app/tsconfig.json",
+    "test": "node tools/derle.ts && node --test --test-concurrency=5 \"shared/**/*.test.ts\" \"workers/**/*.test.ts\" \"tools/**/*.test.ts\" \"tests/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@simplewebauthn/browser": "^14.2.0",
+    "@simplewebauthn/server": "^14.2.1",
+    "qr": "^0.7.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "miniflare": "^5.20261217.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

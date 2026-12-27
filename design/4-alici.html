@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#bfd1e0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15233d">
+<title>Alıcı seç</title>
+<link rel="icon" href="ikon.svg">
+<link rel="stylesheet" href="tasarim.css">
+<link rel="stylesheet" href="onizleme.css">
+<script src="onizleme.js" defer></script>
+</head>
+<body>
+<main class="ekran" id="secili">
+  <header class="ust"><a class="ikon-dugme" href="3-yazma.html" aria-label="Mektuba dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <h1 tabindex="-1">Kime yazıyorsun?</h1>
+    <div class="adres" aria-live="polite">Bu mektubu şu kişiler okuyacak: <strong>İleride doğacak çocuğum ve Deneme</strong><span class="adres-not">Mühür basılınca, mühürlü zarfı ve tarihini görecekler.</span></div>
+    <fieldset class="secim"><legend class="gizli">Alıcılar</legend>
+    <ul class="secenekler">
+      <li><label class="secenek" for="secili1"><input type="checkbox" id="secili1"><span>Kendim</span></label></li>
+      <li><label class="secenek" for="secili2"><input type="checkbox" id="secili2" checked disabled><span>Deneme<small>Eşin. Çocuğuna yazdığın mektubu eşin de okur, o yüzden kendiliğinden eklendi.</small></span></label></li>
+      <li><label class="secenek" for="secili3"><input type="checkbox" id="secili3" checked><span>İleride doğacak çocuğum<small>İleride katılacak. Hesabı olunca bu mektup onu bulur.</small></span></label></li>
+      <li><label class="secenek" for="secili4"><input type="checkbox" id="secili4"><span>Annen</span></label></li>
+    </ul></fieldset>
+    <a class="baglanti" href="8-kisiler.html#cocuk">Başka birini ekle</a>
+    <div class="eylemler"><a class="dugme" href="5-tarih.html">Gününü seç</a></div>
+  </form>
+</main>
+
+<main class="ekran" id="bos" hidden>
+  <header class="ust"><a class="ikon-dugme" href="3-yazma.html" aria-label="Mektuba dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <h1 tabindex="-1">Kime yazıyorsun?</h1>
+    <div class="adres" aria-live="polite"><strong>Kime</strong><span class="soluk">Aşağıdan en az bir kişi seç.</span></div>
+    <fieldset class="secim"><legend class="gizli">Alıcılar</legend>
+    <ul class="secenekler">
+      <li><label class="secenek" for="bos1"><input type="checkbox" id="bos1"><span>Kendim</span></label></li>
+      <li><label class="secenek" for="bos2"><input type="checkbox" id="bos2"><span>Deneme<small>Eşin</small></span></label></li>
+      <li><label class="secenek" for="bos3"><input type="checkbox" id="bos3"><span>İleride doğacak çocuğum<small>İleride katılacak. Hesabı olunca bu mektup onu bulur.</small></span></label></li>
+      <li><label class="secenek" for="bos4"><input type="checkbox" id="bos4"><span>Annen</span></label></li>
+    </ul></fieldset>
+    <a class="baglanti" href="8-kisiler.html#cocuk">Başka birini ekle</a>
+    <div class="eylemler"><button class="dugme" type="button" disabled>Gününü seç</button></div>
+  </form>
+</main>
+</body>
+</html>

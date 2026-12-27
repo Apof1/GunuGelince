@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#bfd1e0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15233d">
+<title>Ayarlar</title>
+<link rel="icon" href="ikon.svg">
+<link rel="stylesheet" href="tasarim.css">
+<link rel="stylesheet" href="onizleme.css">
+<script src="onizleme.js" defer></script>
+</head>
+<body>
+<main class="ekran" id="ayarlar">
+  <div class="ayarlar">
+  <header class="ust"><a class="ikon-dugme" href="2-raf.html" aria-label="Rafa dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <h1 tabindex="-1">Ayarlar</h1>
+  <section class="bolum"><h2>Haber verme</h2><div class="bolum-ic">
+    <div class="satir"><label for="bil">Bu cihaza bildirim gönder<br><span class="kucuk soluk">Yalnızca mektubun yazıldığı yıl görünür, içeriği görünmez.</span></label><input class="salter" type="checkbox" role="switch" id="bil" checked></div>
+    <div class="satir"><p>E-posta<br><strong>deneme@ornek.com</strong></p><a class="baglanti" href="#eposta">Değiştir</a></div>
+  </div></section>
+  <section class="bolum"><h2>Giriş</h2><div class="bolum-ic">
+    <h3>Geçiş anahtarların</h3>
+    <ul class="secenekler">
+      <li class="satir"><p>iPhone<br><span class="kucuk soluk">25 Aralık 2026’da eklendi</span></p><button class="baglanti" type="button">Kaldır</button></li>
+      <li class="satir"><p>Bilgisayar<br><span class="kucuk soluk">3 Ocak 2027’de eklendi</span></p><button class="baglanti" type="button">Kaldır</button></li>
+    </ul>
+    <button class="dugme dugme-ikinci" type="button" data-ac="dogrula">Geçiş anahtarı ekle</button>
+    <h3>Kurtarma kodları</h3>
+    <p>10 koddan 9’u duruyor. Yenilersen eskileri geçersiz olur.</p>
+    <button class="dugme dugme-ikinci" type="button" data-ac="dogrula">Kodları yenile</button>
+  </div></section>
+  <section class="bolum"><h2>iPhone’da ana ekrana ekle</h2><div class="bolum-ic">
+    <p>iPhone, bildirimleri yalnızca ana ekrana eklenen sitelere gönderir.</p>
+    <ol class="basamaklar">
+      <li><span>Bu sayfayı Safari’de aç, Paylaş düğmesine dokun <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3"/><path d="M8 6.500 12 3l4 3.500"/><path d="M7 10H5v11h14V10h-2"/></svg></span></li>
+      <li><span>Listeden Ana Ekrana Ekle’yi seç <svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M12 8.500v7"/><path d="M8.500 12h7"/></svg></span></li>
+      <li><span>Ana ekrandaki mühür simgesinden gir ve bildirimi buradan aç</span></li>
+    </ol>
+  </div></section>
+  <section class="bolum"><h2>Kim ne görebilir?</h2><div class="bolum-ic">
+    <p>Mektubun, gönderilmeden önce bu cihazda şifrelenir. Günü gelmeden bu uygulamada hiç kimse onu açamaz: ne sen ne de alıcısı.</p>
+    <p>Bir şeyi bilmeni isteriz: kasanın anahtarı uygulamayı işleten kişide durur. İsterse programı değiştirip bir mektubu erken açabilir ya da silebilir. Bunu tümüyle imkânsız kılan bir yol yok.</p>
+  </div></section>
+  <section class="bolum"><h2>Oturum</h2><div class="bolum-ic"><button class="dugme dugme-ikinci" type="button">Çıkış yap</button></div></section>
+  </div>
+  <dialog class="pusula" id="dogrula" aria-labelledby="dogrula-b">
+    <h2 id="dogrula-b">Önce sen olduğunu doğrula</h2>
+    <p>Bu değişiklik hesabına girişi etkiliyor. Geçiş anahtarını bir kez daha kullan.</p>
+    <div class="yan-yana"><button class="dugme" type="button" data-kapat>Doğrula</button><button class="baglanti" type="button" data-kapat>Vazgeç</button></div>
+  </dialog>
+</main>
+
+<main class="ekran" id="eposta" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#ayarlar" aria-label="Ayarlara dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <h1 tabindex="-1">Yeni adresini doğrula</h1>
+    <p>yeni@ornek.com adresine 6 haneli bir kod gönderdik. Kodu girene kadar eski adresin geçerli kalır.</p>
+    <div class="alan"><label for="ek">6 haneli kod</label><input class="kod" id="ek" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>
+    <div class="eylemler"><button class="dugme" type="submit">Doğrula</button><button class="baglanti" type="button">Kodu yeniden gönder</button></div>
+  </form>
+</main>
+</body>
+</html>

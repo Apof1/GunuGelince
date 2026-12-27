@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#bfd1e0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15233d">
+<title>Gönder</title>
+<link rel="icon" href="ikon.svg">
+<link rel="stylesheet" href="tasarim.css">
+<link rel="stylesheet" href="onizleme.css">
+<script src="onizleme.js" defer></script>
+</head>
+<body>
+<main class="ekran" id="onay">
+  <header class="ust"><a class="ikon-dugme" href="5-tarih.html" aria-label="Tarihe dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <div class="dar">
+    <h1 tabindex="-1">Göndermeye hazır mı?</h1>
+    <div class="adres">İleride doğacak çocuğum ve Deneme okuyacak <strong>14 Nisan 2045</strong></div>
+    <p><strong>5 saatin var.</strong> Bu sürede değiştirebilir ya da vazgeçebilirsin. Sonra mühür basılır: metin, tarih, alıcı değişmez, silinmez.</p>
+    <p>Mühürden sonra sen de okuyamazsın. Alıcı, mühürlü zarfı ve tarihini görecek; içini günü gelince okuyacak.</p>
+    <div class="eylemler"><a class="dugme dugme-mum" href="#bekliyor">Gönder</a><a class="baglanti" href="3-yazma.html">Mektubu bir daha oku</a></div>
+  </div>
+</main>
+
+<main class="ekran" id="bekliyor" hidden>
+  <header class="ust"><a class="ikon-dugme" href="2-raf.html" aria-label="Rafa dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <div class="dar">
+    <div class="sahne"><div class="mum" aria-hidden="true"><span class="alev"></span></div><div class="buyuk-zarf bekliyor" aria-hidden="true">
+      <div class="zarf-arka"></div>
+      <div class="zarf-kagit"></div>
+      <div class="zarf-on"></div>
+      <div class="zarf-golge"></div>
+      <div class="zarf-kapak"></div>
+      <span class="yumusak"></span><span class="muhur"></span><span class="damga"></span>
+    </div></div>
+    <h1 tabindex="-1">Mum yanıyor</h1>
+    <p class="geri-sayim"><time datetime="PT4H">4 saat</time> kaldı</p>
+    <p>Mum bitince mühür kendiliğinden basılır, burada beklemen gerekmez. O zamana kadar mektup hâlâ senin.</p>
+    <p class="soluk">14 Nisan 2045’te açılacak. İleride doğacak çocuğum ve Deneme okuyacak; mühür basılana kadar onlar bu mektubu görmez.</p>
+    <div class="eylemler"><a class="dugme" href="3-yazma.html">Mektubu düzenle</a><button class="dugme dugme-tehlike" type="button" data-ac="vazgec">Vazgeç</button></div>
+  </div>
+  <dialog class="pusula" id="vazgec" aria-labelledby="vazgec-b">
+    <h2 id="vazgec-b">Göndermekten vazgeç</h2>
+    <p>Mum söner, mektup mühürlenmez. Metin bu cihazda taslak olarak kalır.</p>
+    <div class="yan-yana"><button class="dugme" type="button" data-kapat>Göndermekten vazgeç</button><button class="baglanti" type="button" data-kapat>Mum yansın</button></div>
+  </dialog>
+</main>
+
+<main class="ekran" id="basildi" hidden>
+  <header class="ust"></header>
+  <div class="dar">
+    <div class="sahne"><div class="buyuk-zarf oynat-muhur bekliyor" aria-hidden="true">
+      <div class="zarf-arka"></div>
+      <div class="zarf-kagit"></div>
+      <div class="zarf-on"></div>
+      <div class="zarf-golge"></div>
+      <div class="zarf-kapak"></div>
+      <span class="yumusak"></span><span class="muhur"></span><span class="damga"></span>
+    </div></div>
+    <h1 tabindex="-1">Mühürlendi</h1>
+    <p>14 Nisan 2045’e kadar kimse okuyamaz, değiştiremez, silemez. Sen de.</p>
+    <div class="eylemler"><a class="dugme" href="2-raf.html">Rafa koy</a></div>
+  </div>
+</main>
+</body>
+</html>

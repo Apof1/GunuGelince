@@ -1,0 +1,2 @@
+/* Yalnızca önizleme çubuğu (?cubuk). Yayına girmez. */
+.onizleme { position: fixed; z-index: 99; right: 8px; top: 8px; display: grid; gap: 2px; padding: 8px; background: #101a30; color: #fff; font: 13px/1.6 system-ui, sans-serif; }

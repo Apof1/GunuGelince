@@ -1,0 +1,15 @@
+node_modules/
+.wrangler/
+dist/
+# gizli: anahtarlar, yerel ayarlar, yedekler
+.dev.vars*
+.env*
+*.anahtar*
+*.jwk
+kagit-anahtar*
+yedek-al/
+# gecici test ciktilari
+test-results/
+# kendi yayın ayarların: ilk derlemede wrangler.example.jsonc'den kopyalanır
+workers/*/wrangler.jsonc
+.claude/

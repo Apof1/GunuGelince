@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#bfd1e0">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15233d">
+<title>Günü Gelince</title>
+<link rel="icon" href="ikon.svg">
+<link rel="stylesheet" href="tasarim.css">
+<link rel="stylesheet" href="onizleme.css">
+<script src="onizleme.js" defer></script>
+</head>
+<body>
+<main class="pervaz kapi" id="karsilama">
+  <ol class="kapi-cizgiler" aria-hidden="true">
+    <li><span class="cizgi-ad">2026</span></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li><span class="cizgi-ad">2044</span></li>
+  </ol>
+  <div class="kapi-metin">
+    <p class="marka">Günü Gelince</p>
+    <h1>Bugün yaz, yıllar sonra okunsun.</h1>
+    <div class="zarf" aria-hidden="true"><span class="zarf-tarih">14 Nisan 2044</span><span class="muhur"></span></div>
+    <p>Bir mektup yazarsın, açılacağı günü seçersin. O gün gelene kadar mühürlü durur; sen bile okuyamazsın.</p>
+  </div>
+  <div class="kapi-eylem">
+    <a class="dugme" href="#kayit">Hesap aç</a>
+    <a class="dugme dugme-ikinci" href="#giris">Giriş yap</a>
+  </div>
+</main>
+
+<main class="ekran" id="giris" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#karsilama" aria-label="Karşılamaya dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <div class="dar">
+    <h1 tabindex="-1">Tekrar hoş geldin</h1>
+    <p>Telefonunun ya da bilgisayarının kilidini nasıl açıyorsan öyle gir: yüzünle, parmak izinle ya da cihaz şifrenle.</p>
+    <div class="eylemler"><button class="dugme" type="button">Geçiş anahtarıyla gir</button></div>
+    <h2>Geçiş anahtarın yanında değil mi?</h2>
+    <ul class="secenekler">
+      <li><a class="baglanti" href="#kurtarma">Kurtarma koduyla gir</a></li>
+      <li><a class="baglanti" href="#eposta-kurtarma">E-postayla hesabını kurtar</a></li>
+    </ul>
+  </div>
+</main>
+
+<main class="ekran" id="kurtarma" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#giris" aria-label="Girişe dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <h1 tabindex="-1">Kurtarma kodunu gir</h1>
+    <p>Hesap açarken sakladığın on koddan birini yaz. Her kod bir kez kullanılır.</p>
+    <div class="alan hatali">
+      <label for="kk">Kurtarma kodu</label>
+      <input class="kod-uzun" id="kk" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX" value="7KQ2-M4XD-9TRW-H3V8" aria-invalid="true" aria-describedby="kk-hata">
+      <p class="alan-hata" id="kk-hata">Bu kod geçerli değil ya da daha önce kullanıldı. Başka bir kod dene.</p>
+    </div>
+    <div class="eylemler"><button class="dugme" type="submit">Giriş yap</button><a class="baglanti" href="#eposta-kurtarma">Kodlarım yok</a></div>
+  </form>
+</main>
+
+<main class="ekran" id="eposta-kurtarma" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#giris" aria-label="Girişe dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <h1 tabindex="-1">E-postayla kurtar</h1>
+    <p>Hesabına bağlı adrese 6 haneli bir kod göndeririz.</p>
+    <div class="alan"><label for="ke">E-posta adresin</label><input id="ke" type="email" autocomplete="email" inputmode="email"></div>
+    <div class="eylemler"><button class="dugme" type="submit">Kod gönder</button></div>
+  </form>
+</main>
+
+<main class="ekran" id="kayit" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#karsilama" aria-label="Karşılamaya dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <ol class="adimlar" aria-label="Hesap açma, 1. adım, toplam 5"><li class="gecti"></li><li></li><li></li><li></li><li></li></ol>
+    <h1 tabindex="-1">E-posta adresin</h1>
+    <p>Bir mektubun günü geldiğinde sana buradan haber veririz. Yıllarca kullanacağın bir adres seç.</p>
+    <div class="alan"><label for="e">E-posta</label><input id="e" type="email" autocomplete="email" inputmode="email"></div>
+    <div class="eylemler"><button class="dugme" type="submit">Kod gönder</button></div>
+  </form>
+</main>
+
+<main class="ekran" id="kod" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#kayit" aria-label="E-posta adımına dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <ol class="adimlar" aria-label="Hesap açma, 2. adım, toplam 5"><li class="gecti"></li><li class="gecti"></li><li></li><li></li><li></li></ol>
+    <h1 tabindex="-1">E-postana bir kod gönderdik</h1>
+    <p>deneme@ornek.com adresine gelen 6 haneli kodu yaz.</p>
+    <div class="alan"><label for="k6">6 haneli kod</label><input class="kod" id="k6" inputmode="numeric" autocomplete="one-time-code" maxlength="6" value="4071"></div>
+    <div class="eylemler"><button class="dugme" type="submit">Devam et</button><button class="baglanti" type="button">Kodu yeniden gönder</button></div>
+  </form>
+</main>
+
+<main class="ekran" id="ad" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#kod" aria-label="Kod adımına dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <form class="dar">
+    <ol class="adimlar" aria-label="Hesap açma, 3. adım, toplam 5"><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li><li></li><li></li></ol>
+    <h1 tabindex="-1">Adın ne?</h1>
+    <p>Mektup yazdığın kişiler seni bu adla görecek.</p>
+    <div class="alan"><label for="a">Adın</label><input id="a" autocomplete="name" maxlength="60" value="Deneme"></div>
+    <div class="eylemler"><button class="dugme" type="submit">Devam et</button></div>
+  </form>
+</main>
+
+<main class="ekran" id="gecis" hidden>
+  <header class="ust"><a class="ikon-dugme" href="#ad" aria-label="Ad adımına dön"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a></header>
+  <div class="dar">
+    <ol class="adimlar" aria-label="Hesap açma, 4. adım, toplam 5"><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li><li></li></ol>
+    <h1 tabindex="-1">Şifre yok, sen varsın</h1>
+    <p>Bu cihazda bir geçiş anahtarı (passkey) oluşturacağız. Bundan sonra yüzünle, parmak izinle ya da cihaz şifrenle girersin.</p>
+    <div class="eylemler"><button class="dugme" type="button">Geçiş anahtarı oluştur</button></div>
+  </div>
+</main>
+
+<main class="ekran" id="kodlar" hidden>
+  <header class="ust"></header>
+  <div class="dar">
+    <ol class="adimlar" aria-label="Hesap açma, 5. adım, toplam 5"><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li><li class="gecti"></li></ol>
+    <h1 tabindex="-1">Kurtarma kodların</h1>
+    <p>Telefonunu kaybedersen bu kodlarla girersin. Kâğıda yazdırıp güvendiğin bir yere koy. Bu ekranı kapattıktan sonra bir daha göstermeyiz.</p>
+    <ol class="kodlar"><li>7KQ2-M4XD-9TRW-H3VB</li><li>B8NZ-5PGA-2JYC-6SEF</li><li>Q3HT-W7RK-X4MD-9VN2</li><li>4GYP-C8BJ-7ZQA-T5KE</li><li>M9XS-2FVR-H6WN-3DPG</li><li>E5JC-K7TQ-8YBM-4ZRA</li><li>R2WD-9GHX-5NPV-C7SK</li><li>6TAF-J3ZM-Q8KY-2BXE</li><li>X7VN-4RCG-W2HD-8QPJ</li><li>D4SB-Y9KT-3FZE-M6RW</li></ol>
+    <div class="yan-yana yazdirma"><button class="dugme dugme-ikinci" type="button">Yazdır</button><button class="dugme dugme-ikinci" type="button">Kopyala</button></div>
+    <label class="secenek"><input type="checkbox" id="sakladim"><span>Kodları sakladım</span></label>
+    <div class="eylemler"><button class="dugme" type="button" id="kod-bitir" disabled>Rafa git</button></div>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="%CSP%">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mektubu yedekten aç | %AD%</title>
+<style>%STIL%</style>
+</head>
+<body>
+<main class="ekran kurtar">
+  <div class="dar">
+    <p class="marka">%AD%</p>
+    <h1>Mektubu yedekten aç</h1>
+    <p>Bu sayfa internete bağlanmaz. Seçtiğin dosyalar da yazdığın anahtar da bu bilgisayardan çıkmaz.</p>
+    <noscript><p class="not not-hata"><strong>Betikler kapalı.</strong> Dosyayı Chrome, Edge, Firefox ya da Safari ile aç.</p></noscript>
+    <p class="not not-hata" id="olmaz" hidden><strong>Bu tarayıcı şifre çözemiyor.</strong> Dosyayı bilgisayarda güncel Chrome, Edge ya da Firefox ile aç.</p>
+    <div class="alan">
+      <label for="kagit">1. Kâğıttaki anahtar</label>
+      <p class="kucuk soluk" id="kagit-not">72 hane, yalnızca 0-9 ve A-F. Boşluklar önemsiz.</p>
+      <textarea id="kagit" rows="4" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" aria-describedby="kagit-not"></textarea>
+    </div>
+    <div class="alan">
+      <label for="dosyalar">2. Yedek dosyaları</label>
+      <p class="kucuk soluk" id="dosya-not">Adı .json ile biten dosyalar. Birden çok seçebilirsin.</p>
+      <input id="dosyalar" type="file" multiple accept=".json,application/json" aria-describedby="dosya-not">
+    </div>
+    <p class="gizli" id="durum" role="status"></p>
+  </div>
+  <ul class="dar" id="liste"></ul>
+  <p class="dar kucuk soluk">Günü gelmemiş mektubu bu sayfa açmaz. Bu yalnızca kazara bakmayı önler: anahtar ve yedek aynı kişinin elindeyse gerçek bir engel değildir. İkisi bu yüzden ayrı yerlerde durmalı.</p>
+</main>
+<script>%BETIK%</script>
+</body>
+</html>

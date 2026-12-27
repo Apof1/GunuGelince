@@ -1,0 +1,6 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "module": "esnext", "moduleResolution": "bundler", "lib": ["esnext", "dom", "dom.iterable", "webworker.importscripts"], "types": [] },
+  "include": [".", "../shared"],
+  "exclude": ["../shared/**/*.test.ts"]
+}
